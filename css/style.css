@@ -314,7 +314,7 @@ body.menu {
 .hero {
     color: #fff;
     padding: clamp(88px, 14vw, 200px) 0;
-    background: linear-gradient(120deg, rgba(13, 13, 14, .65), rgba(13, 13, 14, .7)), url(images/hero_option2.jpeg) center/cover, var(--blk)
+    background: linear-gradient(120deg, rgba(13, 13, 14, .65), rgba(13, 13, 14, .7)), url('/hero_option2.jpeg') center/cover, var(--blk)
 }
 
 .hero h1 {

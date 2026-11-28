@@ -13,33 +13,33 @@ window.SITE = {
     { slug: 'smart-home', title: 'Smart Home Systems', intro: 'Connected and controllable systems for modern homes.', image: 'images/smarthome.jpg' }],
   services: [
     {
-      slug: 'electrical-installations', title: 'Electrical installations', tag: 'New circuits, outlets and fittings', image: '/images/electrical_inst.jpg', cats: ['residential', 'commercial'],
+      slug: 'electrical-installations', title: 'Electrical installations', tag: 'New circuits, outlets and fittings', image: 'images/electrical_inst.jpg', cats: ['residential', 'commercial'],
       summary: 'Professional electrical installation for new developments, renovations and existing properties.',
       body: 'Each installation is planned around how the space will be used and delivered with attention to safety, functionality and quality.'
     },
     {
-      slug: 'fuse-board-upgrades', title: 'Fuse board upgrades', tag: 'Consumer units and protection', image: '/images/fusebox.jpg', cats: ['residential'],
+      slug: 'fuse-board-upgrades', title: 'Fuse board upgrades', tag: 'Consumer units and protection', image: 'images/fusebox.jpg', cats: ['residential'],
       summary: 'Modern consumer units that bring safer circuit protection to homes and small businesses.',
       body: 'We replace and upgrade ageing fuse boards, then test the installation on completion so you know it is ready for the way you live and work today.'
     },
     {
-      slug: 'lighting', title: 'Lighting', tag: 'Fittings, fixtures and systems', image: '/images/lighting2.jpg', cats: ['residential', 'commercial', 'smart-home'],
+      slug: 'lighting', title: 'Lighting', tag: 'Fittings, fixtures and systems', image: 'images/lighting2.jpg', cats: ['residential', 'commercial', 'smart-home'],
       summary: 'Tailored lighting solutions that enhance the appearance, atmosphere and function of a space.',
       body: 'From considered residential schemes to commercial lighting, we supply and install fittings and controls to suit the room and the brief.'
     },
     {
-      slug: 'repairs-fault-finding', title: 'Repairs and fault finding', tag: 'Diagnosis and repair', image: '/images/electricalrepairs.jpg', cats: ['residential', 'commercial', 'industrial'],
+      slug: 'repairs-fault-finding', title: 'Repairs and fault finding', tag: 'Diagnosis and repair', image: 'images/electricalrepairs.jpg', cats: ['residential', 'commercial', 'industrial'],
       summary: 'Methodical diagnosis and repair of electrical faults, returning systems to safe, reliable operation.',
       body: 'We trace the cause rather than just the symptom, then carry out the repair neatly and explain clearly what was found.'
     },
     {
-      slug: 'fire-alarms-detection', title: 'Fire alarms and detection', tag: 'Alarms and detectors', image: '/images/firealarm1.jpg', cats: ['residential', 'commercial'],
+      slug: 'fire-alarms-detection', title: 'Fire alarms and detection', tag: 'Alarms and detectors', image: 'images/firealarm1.jpg', cats: ['residential', 'commercial'],
       summary: 'Supply and installation of fire alarm and carbon monoxide detection to help protect people and property.',
       body: 'We advise on suitable detection for your property and install it tidily, with the system explained to you at handover.'
     },
     /* slug had an "&" which broke ?s= links; tag/summary/body rewritten to match the service title (they described cabling). */
     {
-      slug: 'camera-installation-ev-chargers', title: 'Camera Installation & EV Chargers', tag: 'Security cameras and charge points', image: '/images/camera.jpg', cats: ['residential', 'commercial'],
+      slug: 'camera-installation-ev-chargers', title: 'Camera Installation & EV Chargers', tag: 'Security cameras and charge points', image: 'images/camera.jpg', cats: ['residential', 'commercial'],
       summary: 'Neat installation of security cameras and electric vehicle charge points for homes and businesses.',
       body: 'We plan cable routes and power supplies carefully so cameras and chargers are installed tidily, work reliably and are explained to you at handover.'
     }
